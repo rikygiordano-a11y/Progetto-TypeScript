@@ -1,0 +1,46 @@
+Progetto TypeScript – Media & Formazione
+
+📌 Descrizione del progetto
+Questo progetto è stato realizzato utilizzando TypeScript con l’obiettivo di modellare un sistema semplice che rappresenta un contesto legato al mondo dei media,
+della formazione e delle piattaforme di pubblicazione dei contenuti.
+
+Il progetto simula un ambiente realistico in cui:
+- professionisti dei media partecipano a programmi di formazione
+- le piattaforme pubblicano contenuti
+- tutte le interazioni vengono monitorate tramite log in console
+
+ 🧩 Struttura del progetto
+Il progetto si basa sull’utilizzo di interfacce e classi per mantenere il codice tipizzato e organizzato.
+
+Interfacce principali:
+- `IProfessionistaMedia`
+- `IProgrammaFormazione`
+- `IPiattaforma`
+
+Le interfacce definiscono il “contratto” delle entità del sistema, specificando proprietà e metodi.
+
+
+🏗️ Implementazione
+Le interfacce vengono implementate tramite classi concrete che:
+- inizializzano i dati tramite costruttori
+- simulano interazioni reali come:
+  - iscrizione a programmi formativi
+  - pubblicazione di contenuti sulle piattaforme
+
+Le azioni principali vengono tracciate tramite `console.log`.
+
+
+▶️ Esecuzione del progetto
+Il progetto può essere eseguito:
+- direttamente in un ambiente TypeScript
+- oppure compilando il file `.ts` in JavaScript
+
+
+
+🚀 Tecnologie utilizzate
+- TypeScript
+- Visual Studio Code
+
+
+## 👤 Autore
+Riccardo Giordano
